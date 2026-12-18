@@ -14,6 +14,7 @@ mkdir -p "$DEST/Contents/MacOS"
 mkdir -p "$DEST/Contents/Resources"
 
 cp "$BINARY" "$DEST/Contents/MacOS/"
+cp assets/icon.icns "$DEST/Contents/Resources/icon.icns"
 
 cat > "$DEST/Contents/Info.plist" << 'EOF'
 <?xml version="1.0" encoding="UTF-8"?>
@@ -25,6 +26,8 @@ cat > "$DEST/Contents/Info.plist" << 'EOF'
   <string>markdown_editor_rust</string>
   <key>CFBundleIdentifier</key>
   <string>com.tthogho1.markdowneditor</string>
+  <key>CFBundleIconFile</key>
+  <string>icon</string>
   <key>CFBundleName</key>
   <string>Markdown Editor</string>
   <key>CFBundleDisplayName</key>
